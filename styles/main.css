@@ -57,6 +57,10 @@ main {
     }
 }
 
+section img {
+    width: min(100%, 498px);
+}
+
 @media screen and (min-width: 658px) {
     header {
         text-align: left;
