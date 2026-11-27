@@ -9,6 +9,14 @@
     box-sizing: border-box;
 }
 
+body {
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-size: calc(100% + 0.2vw);
+    line-height: 1.5;
+    /* background-color: white;
+    border: 3px solid black; */
+}
+
 header {
     text-align: center;
     line-height: 1.2;
@@ -27,5 +35,11 @@ header {
             width: clamp(40px, 10%, 85px);
             float: left;
         }
+    }
+}
+
+@media only screen and (min-width: 800px) {
+    body {
+        width: (80%, 1000px);
     }
 }
