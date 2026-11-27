@@ -13,8 +13,8 @@ body {
     font-family: Verdana, Arial, Helvetica, sans-serif;
     font-size: calc(100% + 0.2vw);
     line-height: 1.5;
-    /* background-color: white;
-    border: 3px solid black; */
+    /* background-color: white; */
+    border: 2px solid black;
 }
 
 h1, h2, h3, p, ul {
@@ -24,6 +24,7 @@ h1, h2, h3, p, ul {
 header {
     text-align: center;
     line-height: 1.2;
+    border-bottom: 2px solid black;
 
     & h2 {
         font-size: 175%;
@@ -37,6 +38,22 @@ header {
 
     & img {
         display: none;
+    }
+}
+
+main {
+    padding: 0 1em 1em;
+
+    & h1 {
+        font-size: 150%;
+    }
+
+    & h2 {
+        font-size: 130%;
+    }
+
+    & h3 {
+        font-size: 110%;
     }
 }
 
