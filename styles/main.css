@@ -17,9 +17,23 @@ body {
     border: 3px solid black; */
 }
 
+h1, h2, h3, p, ul {
+	padding: .25em 0;
+}
+
 header {
     text-align: center;
     line-height: 1.2;
+
+    & h2 {
+        font-size: 175%;
+        padding: .5em 0 0 0;
+    }
+
+    & h3 {
+        font-size: 130%;
+        padding-bottom: 1em;
+    }
 
     & img {
         display: none;
@@ -34,6 +48,7 @@ header {
             display: block;
             width: clamp(40px, 10%, 85px);
             float: left;
+            margin: .75em 1em;
         }
     }
 }
