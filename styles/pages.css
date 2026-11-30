@@ -1,0 +1,13 @@
+/* Author: Stephanie Schweiger
+    Date: 11/30/2026
+    Menu CSS for Final Project */
+
+dl {
+    margin-top: 1em;
+    /* may want to change bottom margin later */
+    margin-bottom: 1em;
+}
+
+dt {
+    margin-left: 1em;
+}
