@@ -1,3 +1,26 @@
 /* Author: Stephanie Schweiger
-    Date: 11/20/2026
+    Date: 11/30/2026
     Menu CSS for Final Project */
+
+:root {
+    --menu-background-color: black;
+}
+
+.navbar {
+    position: relative;
+    background-color: var(--menu-background-color);
+
+    & ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    & a {
+        display: block;
+        padding: .25em 1em;
+        margin: .25em;
+        text-decoration: none;
+        color: white;
+    }
+}
