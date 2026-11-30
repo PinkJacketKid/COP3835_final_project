@@ -4,6 +4,7 @@
 
 :root {
     --menu-background-color: black;
+    --menu-focus-color: gray;
 }
 
 .navbar {
@@ -22,5 +23,61 @@
         margin: .25em;
         text-decoration: none;
         color: white;
+    }
+
+    & a:hover, a:focus {
+        background-color: var(--menu-focus-color);
+        color: black;
+    }
+
+    & a.current {
+        color: var(--primary-color);
+        font-weight: bold;
+    }
+}
+
+.menu {
+    position: absolute;
+    left: 0;
+    display: none;
+    background-color: var(--menu-background-color);
+}
+
+#checkbox-toggle {
+    display: none;
+}
+
+.menu-btn {
+    display: block;
+    color: white;
+    padding: 0.25em 1em;
+}
+
+.menu-btn::after {
+    content: "\2630";
+}
+
+#checkbox-toggle:checked ~ .menu {
+    display: block;
+}
+
+#checkbox-toggle:checked ~ .menu-btn::after {
+    content: "\2716";
+}
+
+@media only screen and (min-width: 800px) {
+    .menu {
+        position: relative;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+    }
+
+    .menu-btn {
+        display: none;
+    }
+
+    #checkbox-toggle:checked ~ .menu {
+        display: flex;
     }
 }
