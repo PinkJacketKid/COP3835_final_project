@@ -11,3 +11,8 @@ dl {
 dd {
     margin-left: 1.5em;
 }
+
+audio {
+    padding-top: 0.5em;
+    padding-bottom: 0.5em;
+}
