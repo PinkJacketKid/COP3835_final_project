@@ -4,7 +4,6 @@
 
 dl {
     margin-top: 0.5em;
-    /* may want to change bottom margin later */
     margin-bottom: 1em;
 }
 
@@ -18,5 +17,4 @@ dd {
 
 audio {
     padding-top: 0.5em;
-    padding-bottom: 0.5em;
 }
