@@ -59,3 +59,48 @@ th:nth-child(3) {
 th:last-child {
     width: 18%;
 }
+
+@media only screen and (max-width: 640px) {
+    th, td {
+        display: block;
+    }
+
+    thead {
+        display: none;
+    }
+
+    td, td:nth-child(2), td:nth-child(3) {
+        text-align: right;
+    }
+
+    tbody td:first-child {
+        font-weight: bold;
+        background-color: var(--table-color);
+        text-align: left;
+    }
+
+    table {
+        border: none;
+    }
+
+    tbody td {
+        border-bottom: none;
+    }
+
+    tbody td:nth-of-type(2)::before {
+        content: "Movie Name: ";
+    }
+
+    tbody td:nth-of-type(3)::before {
+        content: "Source Name: ";
+    }
+
+    tbody td:nth-of-type(4)::before {
+        content: "Source Type: ";
+    }
+
+    td::before {
+        position: absolute;
+        left: 30px;
+    }
+}
