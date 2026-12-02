@@ -87,6 +87,12 @@ th:last-child {
         border-bottom: none;
     }
 
+    tbody {
+        & tr:last-child td:last-child {
+            border-bottom: 1px solid black;
+        }
+    }
+
     tbody td:nth-of-type(2)::before {
         content: "Movie Name: ";
     }
