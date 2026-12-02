@@ -3,9 +3,13 @@
     Pages CSS for Final Project */
 
 dl {
-    margin-top: 1em;
+    margin-top: 0.5em;
     /* may want to change bottom margin later */
     margin-bottom: 1em;
+}
+
+dt {
+    padding-top: 0.5em;
 }
 
 dd {
