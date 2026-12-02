@@ -38,3 +38,8 @@ th, td {
     padding: .2em .5em;
     text-align: center;
 }
+
+/* data cells in second and third colums */
+td:nth-child(2), td:nth-child(3) {
+    text-align: left;
+}
