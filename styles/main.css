@@ -64,8 +64,10 @@ main {
 }
 
 section img {
+    display: block;
     width: min(100%, 498px);
     padding-top: 1em;
+    margin: 0 auto;
 }
 
 @media screen and (min-width: 658px) {
