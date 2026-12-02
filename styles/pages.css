@@ -2,6 +2,10 @@
     Date: 11/30/2026
     Pages CSS for Final Project */
 
+:root {
+    --table-color: rgb(from var(--primary-color) r g b / .8);
+}
+
 dl {
     margin-top: 0.5em;
     margin-bottom: 1em;
@@ -17,4 +21,20 @@ dd {
 
 audio {
     padding-top: 0.5em;
+}
+
+table {
+    width: 100%;
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+thead {
+    background-color: var(--table-color);
+}
+
+th, td {
+    border: 1px solid black;
+    padding: .2em .5em;
+    text-align: center;
 }
