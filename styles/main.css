@@ -26,6 +26,10 @@ h1, h2, h3, p, ul {
 	padding: .25em 0;
 }
 
+ul {
+    margin-left: 2em;
+}
+
 header {
     text-align: center;
     line-height: 1.2;
