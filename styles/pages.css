@@ -4,6 +4,8 @@
 
 :root {
     --table-color: rgb(from var(--primary-color) r g b / .8);
+    --button-primary-color: forestgreen;
+    --button-hover-color: lightgreen;
 }
 
 dl {
@@ -58,6 +60,52 @@ th:nth-child(3) {
 
 th:last-child {
     width: 18%;
+}
+
+form {
+    & label {
+		display: block;
+	}
+
+    & textarea {
+        width: 100%;
+        padding: .2em;
+        height: 5em;
+        font-family: inherit;
+        font-size: inherit;
+    }
+
+    & input, select, button {
+        font-size: inherit;
+        border-radius: 5px;
+        margin-bottom: .5em;
+    }
+
+    & input, select {
+        width: 100%;
+        padding: .5em;
+    }
+
+    & input:required, input:invalid {
+		border: 2px solid red;
+	}
+
+	& input:valid {
+		border: 2px solid forestgreen;
+	}
+
+    & button {
+        cursor: pointer;
+        font-weight: bold;
+        color: black;
+        background-color: var(--button-primary-color);
+        width: 7em;
+        padding: .5em;
+        margin-top: 1em;
+        &:hover {
+            background-color: var(--button-hover-color);
+        }
+    }
 }
 
 @media only screen and (max-width: 640px) {
