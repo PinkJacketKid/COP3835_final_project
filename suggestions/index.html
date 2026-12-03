@@ -32,5 +32,38 @@
         </ul>
     </nav>
 
+    <main>
+        <section>
+            <h1>Suggestions</h1>
+            <p>
+                You don't see a horror movie in the Recommendations or Inspiration pages? 
+                Fill out this form to send in your suggestion. 
+                We will review it then add it to the website.
+            </p>
+
+            <form action="confirmation.html" method="post">
+                <label for="movie_name">Movie Name:</label>
+                <input type="text" name="movie_name" id="movie_name" autofocus required>
+
+                <label for="movie_year">Movie Year:</label>
+                <input type="number" name="movie_year" id="movie_year" min="1896" max="2099" step="1" value="2026" required>
+
+                <label for="rating">Rating:</label>
+                <select id="rating" name="rating">
+                    <option value="g">G</option>
+                    <option value="pg">PG</option>
+                    <option value="pg-13">PG-13</option>
+                    <option value="r" selected>R</option>
+                    <option value="unrated">Unrated</option>
+                </select>
+
+                <label for="synopsis">Synopsis:</label>
+                <textarea id="synopsis" placeholder="Add your synopsis here."></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+
 </body>
 </html>
